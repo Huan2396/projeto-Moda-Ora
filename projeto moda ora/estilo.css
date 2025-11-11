@@ -1,0 +1,143 @@
+body{
+    font-family: serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color: #121820;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.header__logo{
+    font-size: 2rem;
+    font-weight: 400;
+    color: #fff;
+}
+
+.header__menu ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.header__menu a{
+    text-decoration: none;
+    color: #9ea4af;
+    font-size: 0.9rem;
+    text-decoration: uppercase;
+    transition: color 0.3s ease;
+}
+
+.header__menu a:hover {
+    color: #fff;
+}
+
+.hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.tittle__1 {
+    text-align: center;
+    padding: 100px 20px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tittle__1 h2{
+    font-family: serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.tittle__1 p{
+    font-family: serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #444;
+    margin: 0 auto 80px;
+    max-width: 850px;
+}
+
+.produtos{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.produto{
+    width: 280px;
+    text-align: center;
+    font-family: serif;
+}
+
+.produto img{
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.produto h3{
+    margin-top: 15px;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #222;
+}
+
+.produto p{
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color:#666;
+}
+
+.produto:hover img{
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title__2 {
+    background: #0d2f3f url(imagens/bg_detalhe.png);
+    background-size: contain;
+    padding: 100px 20%;
+    text-align: left;
+}
+
+.title__2 h2{
+    font-family: serif;
+    font-size: 3rem;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+.title__2 p{
+    font-size: 1rem;
+    color: #f2f2f2;
+    max-width: 700px;
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #0b1a20;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p{
+    color: #aaa;
+    font-size:0.9rem;
+    letter-spacing: 1px;
+}
